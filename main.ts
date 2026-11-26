@@ -42,7 +42,11 @@ function main(): void {
   }
 
   // Start from a clean output directory so a stale file can never leak in.
-  rmSync(OUTPUT_DIR, { recursive: true, force: true });
+  // Do not remove OUTPUT_DIR itself: it may be a mount point (the grader's
+  // /output), and removing it fails with EBUSY. Remove only known contents.
+  rmSync(join(OUTPUT_DIR, "app"), { recursive: true, force: true });
+  rmSync(join(OUTPUT_DIR, "screenshots"), { recursive: true, force: true });
+  rmSync(join(OUTPUT_DIR, "dossier.json"), { force: true });
   mkdirSync(OUTPUT_DIR, { recursive: true });
 
   cpSync(appDir, join(OUTPUT_DIR, "app"), { recursive: true });
