@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalandra National Statistics Office — Population, economy, health and education</title>
+<meta name="description" content="Official statistics for the Republic of Kalandra: population 18.42 million, GDP $94.6 billion, and the latest releases from the National Statistics Office.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="brand">Kalandra<small>National Statistics Office</small></p>
+    <p class="updated" id="updatedStamp">Updated 26 November 2026</p>
+    <button id="menuBtn" aria-expanded="false" aria-controls="siteNav">☰ Menu</button>
+  </div>
+  <nav id="siteNav" aria-label="Sections">
+    <a href="index.html" data-nav="home">Home</a>
+    <a href="population.html" data-nav="population">Population</a>
+    <a href="economy.html" data-nav="economy">Economy</a>
+    <a href="health.html" data-nav="health">Health</a>
+    <a href="education.html" data-nav="education">Education</a>
+    <a href="regions.html" data-nav="regions">Regions</a>
+    <a href="sources.html" data-nav="sources">Sources &amp; methods</a>
+  </nav>
+</header>
+
+<main>
+  <div class="page-head">
+    <h1>Kalandra in figures, 2025</h1>
+    <p class="lede">The Republic of Kalandra has 18.42 million people across nine
+    provinces. Its economy grew 4.8% in 2025, inflation averaged 3.2%, and
+    life expectancy reached 74.6 years. Every figure below names its source.</p>
+  </div>
+
+  <section aria-label="Headline indicators">
+    <div class="kpi-grid" id="kpiGrid"></div>
+  </section>
+
+  <div class="grid-2">
+    <section class="card" aria-label="Population trend">
+      <h2>Population, 2015–2025</h2>
+      <p>Eleven years of steady growth — from 16.21 million to 18.42 million
+      people, with growth quickening to 1.7% in 2025.</p>
+      <figure id="homePopChart"></figure>
+      <p class="source">Source: <strong>KNSO Population Census 2025</strong> and
+      Statistical Yearbook 2025, Table 2.1. Figures are mid-year estimates.</p>
+    </section>
+
+    <section class="card" aria-label="Gross domestic product">
+      <h2>GDP, 2015–2025</h2>
+      <p>Output rose from $61.2bn to $94.6bn. The 2020 dip (−2.1%) was the only
+      fall in the series; growth has run above 4% every year since.</p>
+      <figure id="homeGdpChart"></figure>
+      <p class="source">Source: <strong>KNSO National Accounts 2025</strong>,
+      Table 1.1. Current prices, US dollars.</p>
+    </section>
+  </div>
+
+  <div class="grid-2">
+    <section class="card" aria-label="Latest releases">
+      <h2>Latest releases</h2>
+      <ul class="releases" id="releaseList"></ul>
+      <p class="source">All releases are published at 09:00 Kalandra time on
+      the date shown. See <a href="sources.html">Sources &amp; methods</a> for
+      the release calendar.</p>
+    </section>
+
+    <section class="card" aria-label="Largest provinces">
+      <h2>Largest provinces</h2>
+      <p>Meridia, home to the capital Port Meridia, holds 2.86 million people
+      and produces 24.6% of national output — the largest share of any province.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Province</th><th class="num">Population (m)</th><th class="num">GDP share</th></tr></thead>
+          <tbody id="homeProvBody"></tbody>
+        </table>
+      </div>
+      <p class="source">Source: <strong>KNSO Population Census 2025</strong>;
+      GDP shares from <strong>KNSO National Accounts 2025</strong>.
+      <a href="regions.html">All nine provinces →</a></p>
+    </section>
+  </div>
+
+  <section class="card wide" aria-label="About this site">
+    <h2>About the figures</h2>
+    <p>Kalandra is a fictional country and these figures are invented for this
+    site — but they are built to add up. The nine provinces sum to the
+    national population of 18.42 million and to the national area of
+    412,800 km², and GDP per capita ($5,136) is GDP divided by population.
+    Each section names the survey or census its numbers come from and the
+    year they describe, so you can check any figure against its source.</p>
+    <p><a href="population.html">Explore the population →</a> &nbsp;·&nbsp;
+    <a href="economy.html">Explore the economy →</a> &nbsp;·&nbsp;
+    <a href="sources.html">Sources &amp; methods →</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <p><strong>Kalandra National Statistics Office</strong> — 14 Meridian Square,
+    Port Meridia. Figures are published under the Statistics Act of Kalandra
+    and are free to reuse with attribution.</p>
+    <p>All figures on this site are fictional and internally consistent. No
+    real statistics office's brand, text, or images are used.</p>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a><a href="population.html">Population</a>
+      <a href="economy.html">Economy</a><a href="health.html">Health</a>
+      <a href="education.html">Education</a><a href="regions.html">Regions</a>
+      <a href="sources.html">Sources &amp; methods</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Regions of Kalandra — the nine provinces | KNSO</title>
+<meta name="description" content="Kalandra's nine provinces: population, area, density and share of GDP. Meridia is largest at 2.86 million people; Far North is largest by area.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="regions">
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="brand">Kalandra<small>National Statistics Office</small></p>
+    <p class="updated" id="updatedStamp">Updated 26 November 2026</p>
+    <button id="menuBtn" aria-expanded="false" aria-controls="siteNav">☰ Menu</button>
+  </div>
+  <nav id="siteNav" aria-label="Sections">
+    <a href="index.html" data-nav="home">Home</a>
+    <a href="population.html" data-nav="population">Population</a>
+    <a href="economy.html" data-nav="economy">Economy</a>
+    <a href="health.html" data-nav="health">Health</a>
+    <a href="education.html" data-nav="education">Education</a>
+    <a href="regions.html" data-nav="regions">Regions</a>
+    <a href="sources.html" data-nav="sources">Sources &amp; methods</a>
+  </nav>
+</header>
+
+<main>
+  <div class="page-head">
+    <h1>Regions: nine provinces</h1>
+    <p class="lede">Kalandra's nine provinces range from Meridia (2.86 million
+    people on 4,820 km²) to the Far North (2.75 million people on 137,500 km²).
+    Click a column heading to sort; type in the box to filter.</p>
+  </div>
+
+  <section class="card wide" aria-label="Population by province chart">
+    <h2>Population by province, 2025</h2>
+    <figure id="regionChart"></figure>
+    <p class="source">Source: <strong>KNSO Population Census 2025</strong>,
+    Table 2.5. Millions of people.</p>
+  </section>
+
+  <section class="card wide" aria-label="Province table">
+    <h2>All provinces</h2>
+    <div class="controls">
+      <label for="regionSearch" class="group-label">Filter:</label>
+      <input class="search" id="regionSearch" type="search"
+        placeholder="Type a province or capital…" aria-label="Filter provinces">
+    </div>
+    <div class="table-wrap">
+      <table id="regionTable">
+        <thead><tr>
+          <th data-sort="name">Province</th>
+          <th data-sort="capital">Capital</th>
+          <th class="num" data-sort="population">Population (m)</th>
+          <th class="num" data-sort="area">Area (km²)</th>
+          <th class="num" data-sort="density">Density (/km²)</th>
+          <th class="num" data-sort="gdpShare">GDP share</th>
+        </tr></thead>
+        <tbody id="regionBody"></tbody>
+      </table>
+    </div>
+    <p class="count-note" id="regionCount">9 of 9 provinces shown</p>
+    <p class="source">Source: <strong>KNSO Population Census 2025</strong>,
+    Tables 2.1 and 2.5; GDP shares from <strong>KNSO National Accounts
+    2025</strong>. Province populations sum to 18.42 million and areas sum to
+    412,800 km², the national totals.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <p><strong>Kalandra National Statistics Office</strong> — 14 Meridian Square,
+    Port Meridia. Figures are published under the Statistics Act of Kalandra
+    and are free to reuse with attribution.</p>
+    <p>All figures on this site are fictional and internally consistent. No
+    real statistics office's brand, text, or images are used.</p>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a><a href="population.html">Population</a>
+      <a href="economy.html">Economy</a><a href="health.html">Health</a>
+      <a href="education.html">Education</a><a href="regions.html">Regions</a>
+      <a href="sources.html">Sources &amp; methods</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

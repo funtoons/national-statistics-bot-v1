@@ -1,0 +1,365 @@
+/* Kalandra National Statistics Office — visual identity.
+ *
+ * Palette: deep teal ink, warm amber accent, paper background.
+ * Type: Georgia serif for display headings, system sans for body and data.
+ * Layout: a centred column, cards for figures, tables that scroll on a
+ * phone, and a navigation bar that collapses to a menu button. */
+
+:root {
+  --ink: #14302e;
+  --teal: #0f4c4c;
+  --teal-bright: #1d7a6e;
+  --amber: #e8a33d;
+  --amber-dark: #9a6a14;
+  --paper: #f7f4ee;
+  --card: #ffffff;
+  --line: #d9ddd6;
+  --muted: #5c6f6c;
+  --red: #b3543f;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+a { color: var(--teal-bright); }
+a:hover { color: var(--teal); }
+
+/* ---- header -------------------------------------------------------------- */
+
+.masthead {
+  background: var(--teal);
+  color: #fff;
+}
+.masthead-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 18px 20px 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 18px;
+}
+.brand {
+  font-family: var(--serif);
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  margin: 0;
+}
+.brand small {
+  display: block;
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #bfe3d9;
+  margin-top: 2px;
+}
+.updated {
+  margin-left: auto;
+  font-size: 13px;
+  color: #cfe8df;
+}
+nav#siteNav {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 10px 20px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+nav#siteNav a {
+  color: #d8ece5;
+  text-decoration: none;
+  font-size: 14.5px;
+  padding: 8px 12px;
+  border-radius: 6px 6px 0 0;
+}
+nav#siteNav a:hover { background: rgba(255, 255, 255, 0.12); color: #fff; }
+nav#siteNav a.active {
+  background: var(--paper);
+  color: var(--teal);
+  font-weight: 700;
+}
+#menuBtn {
+  display: none;
+  margin: 10px 20px 0 auto;
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 6px;
+  font-size: 15px;
+  padding: 7px 12px;
+  cursor: pointer;
+}
+
+/* ---- page body ------------------------------------------------------------ */
+
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 26px 20px 40px;
+}
+.page-head { margin-bottom: 22px; }
+.page-head h1 {
+  font-family: var(--serif);
+  font-size: 34px;
+  line-height: 1.15;
+  margin: 0 0 6px;
+  color: var(--teal);
+}
+.page-head .lede {
+  font-size: 17px;
+  color: var(--muted);
+  margin: 0;
+  max-width: 720px;
+}
+h2 {
+  font-family: var(--serif);
+  font-size: 23px;
+  color: var(--teal);
+  margin: 30px 0 8px;
+}
+h3 {
+  font-family: var(--serif);
+  font-size: 18px;
+  color: var(--teal);
+  margin: 0 0 6px;
+}
+p { margin: 0 0 12px; }
+.source {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 6px 0 0;
+}
+.source strong { color: var(--muted); }
+
+/* ---- KPI cards ------------------------------------------------------------ */
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 4px 0 8px;
+}
+.kpi {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal-bright);
+  border-radius: 8px;
+  padding: 14px 16px 12px;
+}
+.kpi:nth-child(3n+2) { border-top-color: var(--amber); }
+.kpi-label {
+  font-size: 12.5px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 4px;
+}
+.kpi-value {
+  font-family: var(--serif);
+  font-size: 34px;
+  line-height: 1.1;
+  color: var(--teal);
+  margin: 0 0 4px;
+}
+.kpi-note { font-size: 14px; margin: 0 0 8px; }
+.kpi-source {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0;
+  border-top: 1px solid var(--line);
+  padding-top: 8px;
+}
+
+/* ---- charts and cards ------------------------------------------------------ */
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 6px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px 18px 14px;
+}
+.card figure { margin: 8px 0 0; }
+.card svg { width: 100%; height: auto; display: block; }
+.card.wide { margin-top: 16px; }
+
+/* ---- controls -------------------------------------------------------------- */
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0 12px;
+}
+.controls .group-label {
+  align-self: center;
+  font-size: 13px;
+  color: var(--muted);
+  margin-right: 2px;
+}
+.btn {
+  font: inherit;
+  font-size: 14px;
+  background: #fff;
+  color: var(--teal);
+  border: 1px solid var(--teal-bright);
+  border-radius: 20px;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+.btn:hover { background: #eaf4f1; }
+.btn.on {
+  background: var(--teal);
+  color: #fff;
+  border-color: var(--teal);
+  font-weight: 700;
+}
+.search {
+  font: inherit;
+  font-size: 14.5px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  width: min(320px, 100%);
+  background: #fff;
+  color: var(--ink);
+}
+
+/* ---- tables ---------------------------------------------------------------- */
+
+.table-wrap { overflow-x: auto; margin-top: 6px; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  font-size: 15px;
+}
+th, td {
+  text-align: left;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+th {
+  background: var(--teal);
+  color: #fff;
+  font-size: 13px;
+  letter-spacing: 0.4px;
+}
+th[data-sort] { cursor: pointer; }
+th[data-sort]:hover { background: var(--teal-bright); }
+th.sorted::after { content: " ↕"; }
+td.num, th.num { text-align: right; }
+tbody tr:hover { background: #f0f5f3; }
+.count-note { font-size: 13px; color: var(--muted); margin-top: 8px; }
+
+/* ---- releases -------------------------------------------------------------- */
+
+.releases { list-style: none; margin: 0; padding: 0; }
+.releases li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.releases li:last-child { border-bottom: 0; }
+.releases time {
+  display: block;
+  font-size: 12.5px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--amber-dark);
+  font-weight: 700;
+}
+.releases strong { display: block; font-size: 16px; margin: 2px 0; }
+.releases span { color: var(--muted); font-size: 14.5px; }
+
+/* ---- stat list -------------------------------------------------------------- */
+
+.stat-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 28px;
+  margin: 0;
+}
+.stat-list dt {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+.stat-list dd {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 22px;
+  color: var(--teal);
+}
+.stat-list dd small {
+  font-family: var(--sans);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* ---- footer ----------------------------------------------------------------- */
+
+footer {
+  border-top: 3px solid var(--teal);
+  background: #ece9e0;
+}
+.foot-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 22px 20px 30px;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+.foot-inner p { margin: 0 0 6px; }
+.foot-inner nav { margin-top: 10px; }
+.foot-inner nav a { margin-right: 16px; font-size: 14px; }
+
+/* ---- small screens ---------------------------------------------------------- */
+
+@media (max-width: 760px) {
+  .masthead-inner { padding-bottom: 0; }
+  .brand { font-size: 21px; }
+  .updated { display: none; }
+  #menuBtn { display: block; }
+  nav#siteNav {
+    display: none;
+    flex-direction: column;
+    padding: 8px 20px 12px;
+    gap: 0;
+  }
+  nav#siteNav.open { display: flex; }
+  nav#siteNav a { border-radius: 6px; padding: 10px 12px; }
+  .page-head h1 { font-size: 27px; }
+  .kpi-grid { grid-template-columns: 1fr 1fr; }
+  .grid-2 { grid-template-columns: 1fr; }
+  .stat-list { grid-template-columns: 1fr; }
+  main { padding-top: 20px; }
+}
+
+@media (max-width: 460px) {
+  .kpi-grid { grid-template-columns: 1fr; }
+  .kpi-value { font-size: 30px; }
+}

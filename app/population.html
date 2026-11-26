@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population of Kalandra — 18.42 million in 2025 | KNSO</title>
+<meta name="description" content="Kalandra's population: 18.42 million in 2025, growing 1.7% a year, 58.3% urban, median age 31.4. Age structure, density and the nine provinces.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="population">
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="brand">Kalandra<small>National Statistics Office</small></p>
+    <p class="updated" id="updatedStamp">Updated 26 November 2026</p>
+    <button id="menuBtn" aria-expanded="false" aria-controls="siteNav">☰ Menu</button>
+  </div>
+  <nav id="siteNav" aria-label="Sections">
+    <a href="index.html" data-nav="home">Home</a>
+    <a href="population.html" data-nav="population">Population</a>
+    <a href="economy.html" data-nav="economy">Economy</a>
+    <a href="health.html" data-nav="health">Health</a>
+    <a href="education.html" data-nav="education">Education</a>
+    <a href="regions.html" data-nav="regions">Regions</a>
+    <a href="sources.html" data-nav="sources">Sources &amp; methods</a>
+  </nav>
+</header>
+
+<main>
+  <div class="page-head">
+    <h1>Population: 18.42 million</h1>
+    <p class="lede">Kalandra's population grew by 310,000 people in 2025 — the
+    fastest increase in the series. More than half the country now lives in
+    towns and cities, and the median age is 31.4 years.</p>
+  </div>
+
+  <section aria-label="Key population figures">
+    <dl class="stat-list">
+      <div><dt>Population, 2025</dt><dd>18.42m <small>mid-year estimate</small></dd></div>
+      <div><dt>Growth in 2025</dt><dd>1.7% <small>up from 1.6% in 2024</small></dd></div>
+      <div><dt>Median age</dt><dd>31.4 yrs <small>2025 census</small></dd></div>
+      <div><dt>Density</dt><dd>44.6 <small>people per km²</small></dd></div>
+      <div><dt>Fertility rate</dt><dd>2.1 <small>children per woman, 2025</small></dd></div>
+      <div><dt>Urban share</dt><dd>58.3% <small>of the population</small></dd></div>
+    </dl>
+    <p class="source">Source: <strong>KNSO Population Census 2025</strong>,
+    Statistical Yearbook 2025, Tables 2.1–2.4.</p>
+  </section>
+
+  <div class="grid-2">
+    <section class="card" aria-label="Population trend">
+      <h2>Population, 2015–2025</h2>
+      <figure id="popTrend"></figure>
+      <p class="source">Source: <strong>KNSO Population Census 2025</strong>,
+      Table 2.1. Mid-year estimates, millions.</p>
+    </section>
+
+    <section class="card" aria-label="Annual growth">
+      <h2>Annual growth, 2015–2025</h2>
+      <p>Growth slowed to 1.0% in 2016, then quickened every year from 2021 —
+      the fastest sustained rise since the census series began.</p>
+      <figure id="popGrowth"></figure>
+      <p class="source">Source: <strong>KNSO Population Census 2025</strong>,
+      Table 2.2. Percent change on the previous year.</p>
+    </section>
+  </div>
+
+  <div class="grid-2">
+    <section class="card" aria-label="Age structure">
+      <h2>Age structure, 2025</h2>
+      <p>One in four Kalandrans is under 15, and only 8.1% are 65 or older —
+      a young population by world standards, with a wide working-age base.</p>
+      <figure id="ageChart"></figure>
+      <p class="source">Source: <strong>KNSO Population Census 2025</strong>,
+      Table 2.3. Percent of the total population.</p>
+    </section>
+
+    <section class="card" aria-label="Urban and rural">
+      <h2>Urban and rural, 2025</h2>
+      <p>58.3% of Kalandrans live in urban areas, up from 52.9% in 2015.
+      Port Meridia alone holds 2.1 million people — more than one in nine
+      Kalandrans.</p>
+      <figure id="urbanChart"></figure>
+      <p class="source">Source: <strong>KNSO Population Census 2025</strong>,
+      Table 2.4. Urban areas are settlements of 10,000 or more people.</p>
+    </section>
+  </div>
+
+  <section class="card wide" aria-label="Population by province">
+    <h2>Population by province, 2025</h2>
+    <p>Meridia is the most populous province at 2.86 million; the Coral Isles
+    are the smallest at 1.31 million. Far North covers a third of the land
+    but holds only 2.75 million people, so its density is the lowest.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Province</th><th>Capital</th><th class="num">Population (m)</th><th class="num">Area (km²)</th><th class="num">Density (/km²)</th><th class="num">GDP share</th></tr></thead>
+        <tbody id="provBody"></tbody>
+      </table>
+    </div>
+    <p class="source">Source: <strong>KNSO Population Census 2025</strong>,
+    Tables 2.1 and 2.5. Densities are population divided by land area.
+    <a href="regions.html">Sort and search all provinces →</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <p><strong>Kalandra National Statistics Office</strong> — 14 Meridian Square,
+    Port Meridia. Figures are published under the Statistics Act of Kalandra
+    and are free to reuse with attribution.</p>
+    <p>All figures on this site are fictional and internally consistent. No
+    real statistics office's brand, text, or images are used.</p>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a><a href="population.html">Population</a>
+      <a href="economy.html">Economy</a><a href="health.html">Health</a>
+      <a href="education.html">Education</a><a href="regions.html">Regions</a>
+      <a href="sources.html">Sources &amp; methods</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

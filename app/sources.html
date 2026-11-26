@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sources &amp; methods — Kalandra National Statistics Office</title>
+<meta name="description" content="Where every Kalandra figure comes from: the Population Census 2025, National Accounts, Labour Force Survey, Consumer Prices, Trade Statistics, and the Health and Education Survey.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="sources">
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="brand">Kalandra<small>National Statistics Office</small></p>
+    <p class="updated" id="updatedStamp">Updated 26 November 2026</p>
+    <button id="menuBtn" aria-expanded="false" aria-controls="siteNav">☰ Menu</button>
+  </div>
+  <nav id="siteNav" aria-label="Sections">
+    <a href="index.html" data-nav="home">Home</a>
+    <a href="population.html" data-nav="population">Population</a>
+    <a href="economy.html" data-nav="economy">Economy</a>
+    <a href="health.html" data-nav="health">Health</a>
+    <a href="education.html" data-nav="education">Education</a>
+    <a href="regions.html" data-nav="regions">Regions</a>
+    <a href="sources.html" data-nav="sources">Sources &amp; methods</a>
+  </nav>
+</header>
+
+<main>
+  <div class="page-head">
+    <h1>Sources &amp; methods</h1>
+    <p class="lede">Every figure on this site comes from one of six KNSO
+    publications. This page names each one, what it covers, and when the next
+    release is due.</p>
+  </div>
+
+  <section class="card wide" aria-label="Sources">
+    <h2>The six sources</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Publication</th><th>What it covers</th><th>Used for</th><th>Latest edition</th></tr></thead>
+        <tbody>
+          <tr><td>Population Census</td><td>Everyone counted on census night, by age, place, and household</td><td>Population, age, urban share, provinces</td><td>2025 (final)</td></tr>
+          <tr><td>Statistical Yearbook</td><td>The office's annual compendium of every series</td><td>All series, 2015–2025</td><td>2025</td></tr>
+          <tr><td>National Accounts</td><td>GDP, growth, spending shares, and regional output</td><td>GDP, GDP per capita, trade shares</td><td>Q3 2025</td></tr>
+          <tr><td>Labour Force Survey</td><td>Employment, unemployment, and sector of work</td><td>Unemployment, employment by sector</td><td>Q3 2025</td></tr>
+          <tr><td>Consumer Prices</td><td>Prices of a fixed basket of goods and services</td><td>Inflation (CPI)</td><td>October 2025</td></tr>
+          <tr><td>Health and Education Survey</td><td>Household survey of health, schooling, and literacy</td><td>Life expectancy, mortality, literacy, enrolment</td><td>2025</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="card wide" aria-label="Methods">
+    <h2>How the figures are made</h2>
+    <p><strong>Population.</strong> The census counts every person present in
+    Kalandra on census night, 14 March 2025. Mid-year estimates between
+    censuses add births, subtract deaths, and add net migration.</p>
+    <p><strong>GDP.</strong> National Accounts follow the production approach:
+    the value added of every industry, plus taxes on products less subsidies.
+    Figures are in current US dollars; growth rates are in constant 2020
+    prices.</p>
+    <p><strong>Inflation.</strong> The CPI tracks a fixed basket of 412 goods
+    and services priced monthly in 38 towns. The annual rate compares the
+    average index of one year with the average of the previous year.</p>
+    <p><strong>Unemployment.</strong> The Labour Force Survey interviews
+    24,000 households each quarter. A person is unemployed if they did no
+    paid work in the reference week, were available to start, and looked for
+    work in the past four weeks.</p>
+    <p><strong>Health and education.</strong> The Health and Education Survey
+    interviews 18,500 households. Literacy is self-reported and checked with
+    a short reading task; enrolment counts children registered at a school
+    on 1 October.</p>
+    <p><strong>Rounding.</strong> Figures are rounded for display; totals may
+    differ by 0.1 from the sum of rounded parts. Province populations and
+    areas sum exactly to the national totals.</p>
+  </section>
+
+  <section class="card wide" aria-label="Release calendar">
+    <h2>Release calendar</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Date</th><th>Release</th></tr></thead>
+        <tbody id="calendarBody"></tbody>
+      </table>
+    </div>
+    <p class="source">Releases are published at 09:00 Kalandra time. The
+    calendar is set each January and updated when a date moves.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <p><strong>Kalandra National Statistics Office</strong> — 14 Meridian Square,
+    Port Meridia. Figures are published under the Statistics Act of Kalandra
+    and are free to reuse with attribution.</p>
+    <p>All figures on this site are fictional and internally consistent. No
+    real statistics office's brand, text, or images are used.</p>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a><a href="population.html">Population</a>
+      <a href="economy.html">Economy</a><a href="health.html">Health</a>
+      <a href="education.html">Education</a><a href="regions.html">Regions</a>
+      <a href="sources.html">Sources &amp; methods</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

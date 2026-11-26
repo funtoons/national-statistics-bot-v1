@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health in Kalandra — life expectancy 74.6 years | KNSO</title>
+<meta name="description" content="Health in Kalandra in 2025: life expectancy 74.6 years, infant mortality 11.8 per 1,000 births, 2.8 hospital beds and 1.9 physicians per 1,000 people.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="health">
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="brand">Kalandra<small>National Statistics Office</small></p>
+    <p class="updated" id="updatedStamp">Updated 26 November 2026</p>
+    <button id="menuBtn" aria-expanded="false" aria-controls="siteNav">☰ Menu</button>
+  </div>
+  <nav id="siteNav" aria-label="Sections">
+    <a href="index.html" data-nav="home">Home</a>
+    <a href="population.html" data-nav="population">Population</a>
+    <a href="economy.html" data-nav="economy">Economy</a>
+    <a href="health.html" data-nav="health">Health</a>
+    <a href="education.html" data-nav="education">Education</a>
+    <a href="regions.html" data-nav="regions">Regions</a>
+    <a href="sources.html" data-nav="sources">Sources &amp; methods</a>
+  </nav>
+</header>
+
+<main>
+  <div class="page-head">
+    <h1>Health: life expectancy 74.6 years</h1>
+    <p class="lede">A child born in Kalandra in 2025 can expect to live 74.6
+    years — 2.7 years longer than a child born in 2015. Infant mortality has
+    fallen by more than a third over the same decade.</p>
+  </div>
+
+  <section aria-label="Key health figures">
+    <dl class="stat-list">
+      <div><dt>Life expectancy at birth</dt><dd>74.6 yrs <small>2025</small></dd></div>
+      <div><dt>Infant mortality</dt><dd>11.8 <small>per 1,000 live births, 2025</small></dd></div>
+      <div><dt>Under-five mortality</dt><dd>14.6 <small>per 1,000 live births, 2025</small></dd></div>
+      <div><dt>Maternal mortality</dt><dd>62 <small>per 100,000 live births, 2025</small></dd></div>
+      <div><dt>Hospital beds</dt><dd>2.8 <small>per 1,000 people, 2025</small></dd></div>
+      <div><dt>Physicians</dt><dd>1.9 <small>per 1,000 people, 2025</small></dd></div>
+      <div><dt>Health spending</dt><dd>4.6% <small>of GDP, 2025</small></dd></div>
+      <div><dt>Child vaccination</dt><dd>94.1% <small>fully immunised, 2025</small></dd></div>
+    </dl>
+    <p class="source">Source: <strong>KNSO Health and Education Survey
+    2025</strong>, Tables 5.1–5.4, and <strong>KNSO National Accounts
+    2025</strong> (spending).</p>
+  </section>
+
+  <section class="card wide" aria-label="Life expectancy and infant mortality chart">
+    <h2>Longer lives, fewer infant deaths</h2>
+    <div class="controls" role="group" aria-label="Choose indicator">
+      <span class="group-label">Show:</span>
+      <button class="btn on" data-health="life" aria-pressed="true">Life expectancy (years)</button>
+      <button class="btn" data-health="infant" aria-pressed="false">Infant mortality (per 1,000)</button>
+    </div>
+    <figure id="healthChart"></figure>
+    <p class="source">Source: <strong>KNSO Health and Education Survey
+    2025</strong>, Table 5.1. Life expectancy at birth; infant deaths per
+    1,000 live births. The 2020 plateau in life expectancy coincides with the
+    pandemic year recorded in the survey.</p>
+  </section>
+
+  <section class="card wide" aria-label="What the numbers mean">
+    <h2>What the numbers mean</h2>
+    <p><strong>Life expectancy</strong> is the average number of years a
+    newborn would live if death rates at each age stayed as they are in 2025.
+    It rose every year except 2020, when it held at 73.0 years.</p>
+    <p><strong>Infant mortality</strong> counts deaths before a child's first
+    birthday per 1,000 live births. It fell from 18.4 in 2015 to 11.8 in 2025
+    — the largest improvement of any headline health indicator.</p>
+    <p><strong>Coverage:</strong> 94.1% of children aged 12–23 months were
+    fully immunised in 2025, and 2.8 hospital beds serve every 1,000 people.
+    Health spending was 4.6% of GDP, up from 4.1% in 2015.</p>
+    <p class="source">Source: <strong>KNSO Health and Education Survey
+    2025</strong>. Definitions follow the survey's methods note; see
+    <a href="sources.html">Sources &amp; methods</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-inner">
+    <p><strong>Kalandra National Statistics Office</strong> — 14 Meridian Square,
+    Port Meridia. Figures are published under the Statistics Act of Kalandra
+    and are free to reuse with attribution.</p>
+    <p>All figures on this site are fictional and internally consistent. No
+    real statistics office's brand, text, or images are used.</p>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a><a href="population.html">Population</a>
+      <a href="economy.html">Economy</a><a href="health.html">Health</a>
+      <a href="education.html">Education</a><a href="regions.html">Regions</a>
+      <a href="sources.html">Sources &amp; methods</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
